@@ -1,0 +1,13 @@
+# Librerías instaladas con npm (se recrean con "npm install")
+node_modules/
+
+# Configuración local con contraseñas: NUNCA se sube
+.env
+
+# Registros y archivos del sistema
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Configuración personal del editor
+.vscode/

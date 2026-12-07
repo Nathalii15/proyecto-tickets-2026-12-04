@@ -1,0 +1,22 @@
+{
+  "name": "sistema-tickets-soporte",
+  "version": "1.0.0",
+  "description": "Aplicación web para registrar y gestionar solicitudes de soporte (cliente, líder e ingeniero).",
+  "main": "backend/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env backend/server.js",
+    "dev": "node --watch --env-file-if-exists=.env backend/server.js",
+    "usuarios-prueba": "node --env-file-if-exists=.env backend/scripts/crear-usuarios-prueba.js"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.1"
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ver Mis Tareas - Desarrollador</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="interfaz-dashboard">
+        <header class="franja-verde-superior">
+            <h1>Ver Mis Tareas (Tickets Asignados)</h1>
+        </header>
+
+        <div class="bloque-inferior">
+            <aside class="menu-lateral-izquierdo">
+                <div class="logo-sena-contenedor"><div class="logo-sena-circulo"></div></div>
+                <nav class="opciones-navegacion">
+                    <a href="perfil.html">🏠 Mi Perfil</a>
+                    <a href="mis-tareas.html" class="solo-desarrollador activo">🛠️ Mis Tareas</a>
+                    <a href="notificaciones.html">⏱️ Notificaciones</a>
+                    <a href="#" onclick="cerrarSesion()">🚪 Cerrar Sesión</a>
+                </nav>
+            </aside>
+
+            <div class="zona-trabajo-derecha">
+                <div class="sub-barra-blanca">
+                    <div class="iconos-usuario"><div class="avatar-usuario"></div></div>
+                </div>
+
+                <main class="contenedor-tabla-dashboard">
+                    <h2>Soportes Asignados y Rechazados</h2>
+                    <div class="tabla-responsiva">
+                        <table class="tabla-tickets-dash">
+                            <thead>
+                                <tr>
+                                    <th>Id</th>
+                                    <th>Asunto / Cliente</th>
+                                    <th>Estado</th>
+                                    <th>Prioridad</th>
+                                    <th>Gestionar Ajuste</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaTareasDevBody"></tbody>
+                        </table>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Clientes - Taller SENA</title>
+    <!-- Conectamos el archivo CSS general -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        
+        <!-- Título superior de la pantalla -->
+        <h1 class="titulo-superior">Registro Clientes</h1>
+
+        <!-- Tarjeta blanca del formulario -->
+        <main class="tarjeta-blanca">
+            
+            <!-- Contenedor del avatar circular idéntico a tu Figma -->
+            <div class="contenedor-avatar">
+                <div class="avatar-silueta">
+                    <svg viewBox="0 0 24 24" width="60" height="60" fill="#1a4d4a">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <form id="formularioRegistro">
+                <!-- Campo de Nombre y Apellido -->
+                <div class="campo-formulario">
+                    <label for="nombreRegistro">Nombre y Apellido</label>
+                    <input type="text" id="nombreRegistro" placeholder="Nombre completo" required>
+                </div>
+
+                <!-- Campo de Correo -->
+                <div class="campo-formulario">
+                    <label for="correoRegistro">Correo</label>
+                    <input type="email" id="correoRegistro" placeholder="Correo electrónico" required>
+                </div>
+
+                <!-- Campo de Contraseña -->
+                <div class="campo-formulario">
+                    <label for="passwordRegistro">Contraseña</label>
+                    <div class="caja-password-icono">
+                        <input type="password" id="passwordRegistro" placeholder="Contraseña" required>
+                        <span class="icono-ojo">👁️</span>
+                    </div>
+                </div>
+
+                <!-- Botón de acción naranja -->
+                <button type="submit" class="boton-naranja">Regístrate</button>
+            </form>
+
+            <!-- Enlace para regresar por si ya tiene cuenta -->
+            <div class="enlace-volver">
+                <a href="index.html">¿Ya tienes cuenta? Inicia Sesión</a>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Conectamos el script de interactividad -->
+    <script src="js/script.js"></script>
+</body>
+</html>

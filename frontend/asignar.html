@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asignación de Tickets (Líder) - Taller SENA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="interfaz-dashboard">
+        <header class="franja-verde-superior">
+            <h1>Asignación de Tickets</h1>
+        </header>
+
+        <div class="bloque-inferior">
+            <aside class="menu-lateral-izquierdo">
+                <div class="logo-sena-contenedor"><div class="logo-sena-circulo"></div></div>
+                <nav class="opciones-navegacion">
+                    <a href="perfil.html">🏠 Mi Perfil</a>
+                    <a href="bandeja.html" class="solo-cliente">🎫 Mis Soportes</a>
+                    <a href="crear-ticket.html" class="solo-cliente">📋 Crear Soporte</a>
+                    <a href="bandeja-lider.html" class="solo-lider">🎫 Soportes Clientes</a>
+                    <a href="asignar.html" class="solo-lider activo">🔀 Asignar Soporte</a>
+                    <a href="mis-tareas.html" class="solo-desarrollador">🛠️ Mis Tareas</a>
+                    <a href="notificaciones.html">⏱️ Notificaciones</a>
+                    <a href="#" onclick="cerrarSesion()">🚪 Cerrar Sesión</a>
+                </nav>
+            </aside>
+
+            <div class="zona-trabajo-derecha" style="overflow-y: auto;">
+                <div class="sub-barra-blanca">
+                    <div class="iconos-usuario">
+                        <div class="avatar-usuario"></div>
+                    </div>
+                </div>
+
+                <!-- Formulario: elegir ticket abierto, ingeniero y prioridad -->
+                <main class="contenedor-formulario-dashboard">
+                    <h2>Asignar Ticket a un Ingeniero</h2>
+
+                    <form id="formularioAsignar">
+                        <div class="grupo-campo-dash">
+                            <label for="selectTicketAsignar">Ticket abierto</label>
+                            <select id="selectTicketAsignar" required>
+                                <option value="">Cargando…</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo-campo-dash">
+                            <label for="selectDesarrollador">Ingeniero de soporte</label>
+                            <select id="selectDesarrollador" required>
+                                <option value="">Cargando…</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo-campo-dash">
+                            <label for="selectPrioridad">Prioridad</label>
+                            <select id="selectPrioridad" required>
+                                <option value="">Seleccione…</option>
+                                <option value="Baja">Baja</option>
+                                <option value="Media">Media</option>
+                                <option value="Alta">Alta</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="boton-crear-formulario">Asignar</button>
+                    </form>
+                </main>
+
+                <!-- Tickets que ya tienen ingeniero y no están cerrados -->
+                <section class="contenedor-tabla-dashboard">
+                    <h2>Tickets en Proceso</h2>
+                    <div class="tabla-responsiva">
+                        <table class="tabla-tickets-dash">
+                            <thead>
+                                <tr>
+                                    <th>Id</th>
+                                    <th>Asunto / Cliente</th>
+                                    <th>Ingeniero</th>
+                                    <th>Prioridad</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaAsignadosBody"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

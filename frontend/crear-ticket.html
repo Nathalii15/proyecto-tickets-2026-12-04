@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Ticket (Soporte) - SENA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Contenedor General del Dashboard -->
+    <div class="interfaz-dashboard">
+        
+        <!-- 1. BARRA SUPERIOR NARANJA -->
+        <header class="franja-naranja-superior">
+            <h1>Crear Ticket (Soporte)</h1>
+        </header>
+
+        <!-- Contenedor del contenido inferior (Menú + Formulario) -->
+        <div class="bloque-inferior">
+            
+            <!-- 2. MENÚ LATERAL VERDE ACTUALIZADO -->
+            <aside class="menu-lateral-izquierdo">
+                <div class="logo-sena-contenedor">
+                    <!-- Simulamos el círculo del logo del SENA -->
+                    <div class="logo-sena-circulo"></div>
+                </div>
+     <nav class="opciones-navegacion">
+    <a href="perfil.html">🏠 Mi Perfil</a>
+    <a href="bandeja.html" class="solo-cliente">🎫 Mis Soportes</a>
+    <a href="crear-ticket.html" class="solo-cliente">📋 Crear Soporte</a>
+    <a href="bandeja-lider.html" class="solo-lider">🎫 Soportes Clientes</a>
+    <a href="asignar.html" class="solo-lider">🔀 Asignar Soporte</a>
+    <a href="mis-tareas.html" class="solo-desarrollador">🛠️ Mis Tareas</a>
+    <a href="notificaciones.html">⏱️ Notificaciones</a>
+    <a href="#" onclick="cerrarSesion()">🚪 Cerrar Sesión</a>
+</nav>
+            </aside>
+
+            <!-- 3. ÁREA DE TRABAJO (Sub-barra blanca + Formulario) -->
+            <div class="zona-trabajo-derecha">
+                
+                <!-- Sub-barra blanca con campana y usuario -->
+                <div class="sub-barra-blanca">
+                    <div class="iconos-usuario">
+                        <span class="campana-notificacion">🔔</span>
+                        <div class="avatar-usuario"></div>
+                    </div>
+                </div>
+
+                <!-- Contenedor real del formulario -->
+                <main class="contenedor-formulario-dashboard">
+                    <h2>Crear Ticket</h2>
+                    
+                    <form id="formularioSoporte">
+                        <div class="grupo-campo-dash">
+                            <label for="tituloSoporte">Título</label>
+                            <input type="text" id="tituloSoporte" required>
+                        </div>
+
+                        <div class="grupo-campo-dash">
+                            <label for="descripcionSoporte">Descripción</label>
+                            <textarea id="descripcionSoporte" rows="5" required></textarea>
+                        </div>
+
+                        <div class="grupo-campo-dash">
+                            <label for="categoriaSoporte">Categoría</label>
+                            <select id="categoriaSoporte" required>
+                                <option value=""></option>
+                                <option value="plataforma">SofiaPlus / Zajuna</option>
+                                <option value="hardware">Falla de Equipos</option>
+                                <option value="red">Conectividad</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="boton-crear-formulario">Crear</button>
+                    </form>
+                </main>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

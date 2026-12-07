@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Recuperar  Contraseña </title>
+    <!-- Usamos el mismo archivo CSS para mantener los colores uniformes -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        
+        <h1 class="titulo-superior"> Recuperar Contraseña</h1>
+
+        <!-- Tarjeta blanca del formulario -->
+        <main class="tarjeta-blanca">
+            <h2>Restablecer Clave</h2>
+            <p class="texto-ayuda">Ingresa tu correo electrónico registrado y te enviaremos un enlace para restaurar tu contraseña.</p>
+            
+            <form id="formularioRecuperar">
+                <!-- Campo de E-mail -->
+                <div class="campo-formulario">
+                    <label for="emailRecuperar">E-mail institucional</label>
+                    <input type="email" id="emailRecuperar" placeholder="ejemplo@sistema_tickets.com" required>
+                </div>
+
+                <!-- Botón de acción naranja -->
+                <button type="submit" class="boton-naranja">Enviar enlace de recuperación</button>
+            </form>
+
+            <!-- Enlace para volver atrás si el usuario se arrepiente -->
+            <div class="enlace-volver">
+                <a href="index.html">← Volver al Inicio de Sesión</a>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Conectamos el JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificaciones - Taller SENA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="interfaz-dashboard">
+        
+        <!-- 1. BARRA SUPERIOR VERDE OSCURO -->
+        <header class="franja-verde-superior">
+            <h1>Centro de Notificaciones</h1>
+        </header>
+
+        <div class="bloque-inferior">
+            
+            <!-- 2. MENÚ LATERAL IZQUIERDO -->
+            <aside class="menu-lateral-izquierdo">
+                <div class="logo-sena-contenedor">
+                    <div class="logo-sena-circulo"></div>
+                </div>
+    <nav class="opciones-navegacion">
+    <a href="perfil.html">🏠 Mi Perfil</a>
+    <a href="bandeja.html" class="solo-cliente">🎫 Mis Soportes</a>
+    <a href="crear-ticket.html" class="solo-cliente">📋 Crear Soporte</a>
+    <a href="bandeja-lider.html" class="solo-lider">🎫 Soportes Clientes</a>
+    <a href="asignar.html" class="solo-lider">🔀 Asignar Soporte</a>
+    <a href="mis-tareas.html" class="solo-desarrollador">🛠️ Mis Tareas</a>
+    <a href="notificaciones.html">⏱️ Notificaciones</a>
+    <a href="#" onclick="cerrarSesion()">🚪 Cerrar Sesión</a>
+</nav>
+
+            </aside>
+
+            <!-- 3. CONTENIDO CENTRAL (Buscador + Alertas de Ingenieros) -->
+            <div class="zona-trabajo-derecha">
+                
+                <div class="sub-barra-blanca">
+                    <div class="iconos-usuario">
+                        <div class="avatar-usuario"></div>
+                    </div>
+                </div>
+
+                <main class="contenedor-tabla-dashboard">
+                    <h2>Alertas de Soportes</h2>
+                    
+                    <!-- Filtros de búsqueda para las alertas -->
+                    <div class="barra-filtros-dashboard">
+                        <div class="filtros-izquierdos">
+                            <input type="text" placeholder="🔍 Buscar por ingeniero o ticket..." class="input-buscar" id="buscarNotificacion">
+                            <select id="filtroEstadoAjuste">
+                                <option value="todos">Todos los estados</option>
+                                <option value="resuelto">Ajuste Realizado ✔️</option>
+                                <option value="revision">En revisión 🔍</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Lista de Notificaciones Estilizadas -->
+                    <!-- Las tarjetas las crea js/script.js con el historial de la base de datos -->
+                    <div class="contenedor-lista-notificaciones">
+                        <p class="mensaje-vacio">Cargando notificaciones…</p>
+                    </div>
+                </main>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

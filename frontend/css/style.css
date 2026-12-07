@@ -1,0 +1,590 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* INTERFAZ COMPLETA */
+.interfaz-dashboard {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* FRANJA NARANJA SUPERIOR */
+.franja-naranja-superior {
+    background-color: #ff4500; /* Naranja encendido de tu imagen */
+    color: #ffffff;
+    padding: 15px 30px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.franja-naranja-superior h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* BLOQUE INFERIOR (Cuerpo) */
+.bloque-inferior {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    height: calc(100vh - 70px);
+}
+
+/* MENÚ LATERAL IZQUIERDO */
+.menu-lateral-izquierdo {
+    width: 250px;
+    background-color: #0d6159; /* Verde oscuro opaco como tu captura */
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.logo-sena-contenedor {
+    padding: 0 25px;
+    margin-bottom: 30px;
+}
+
+.logo-sena-circulo {
+    width: 45px;
+    height: 45px;
+    background-color: #ffffff;
+    border-radius: 50%;
+}
+
+.opciones-navegacion {
+    display: flex;
+    flex-direction: column;
+}
+
+.opciones-navegacion a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 25px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-align: left;
+    transition: background 0.2s;
+}
+
+.opciones-navegacion a:hover, .opciones-navegacion a.activo {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* AREA DE TRABAJO DERECHA */
+.zona-trabajo-derecha {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f7;
+}
+
+/* SUB-BARRA BLANCA DE NOTIFICACIONES */
+.sub-barra-blanca {
+    background-color: #ffffff;
+    height: 50px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.iconos-usuario {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.campana-notificacion {
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #666;
+}
+
+.avatar-usuario {
+    width: 32px;
+    height: 32px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+/* CONTENEDOR DEL FORMULARIO */
+.contenedor-formulario-dashboard {
+    padding: 40px;
+    max-width: 800px;
+    width: 100%;
+    text-align: left;
+}
+
+.contenedor-formulario-dashboard h2 {
+    color: #111111;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* CAMPOS DEL FORMULARIO */
+.grupo-campo-dash {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-campo-dash label {
+    font-size: 0.95rem;
+    color: #222222;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.grupo-campo-dash input, 
+.grupo-campo-dash textarea, 
+.grupo-campo-dash select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 8px; /* Bordes suaves redondeados de tu foto */
+    font-size: 0.95rem;
+    outline: none;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.grupo-campo-dash textarea {
+    resize: none;
+}
+
+/* BOTÓN CREAR NARANJA */
+.boton-crear-formulario {
+    width: 100%;
+    background-color: #ff4500; /* Mismo color de la franja de arriba */
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+.boton-crear-formulario:hover {
+    background-color: #e03d00;
+}
+
+/* ========================================== */
+/* ESTILOS ESPECÍFICOS PARA LA BANDEJA (.html)*/
+/* ========================================== */
+
+/* Franja superior Verde Oscuro */
+.franja-verde-superior {
+    background-color: #063c37; /* Verde oscuro idéntico a tu barra */
+    color: #ffffff;
+    padding: 15px 30px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centra el título principal */
+}
+
+.franja-verde-superior h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Contenedor principal de la tabla */
+.contenedor-tabla-dashboard {
+    padding: 30px;
+    flex: 1;
+    width: 100%;
+}
+
+.contenedor-tabla-dashboard h2 {
+    font-size: 1.5rem;
+    color: #111111;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* BARRA DE FILTROS */
+.barra-filtros-dashboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filtros-izquierdos {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+.input-buscar {
+    max-width: 250px;
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: #ffffff;
+}
+
+.barra-filtros-dashboard select {
+    padding: 8px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #444444;
+}
+
+/* Botón Nuevo Ticket Naranja */
+.boton-nuevo-ticket-dash {
+    background-color: #e64a19; /* Color naranja de tu imagen */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.boton-nuevo-ticket-dash:hover {
+    background-color: #d84315;
+}
+
+/* DISEÑO DE LA TABLA */
+.tabla-responsiva {
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    overflow-x: auto;
+}
+
+.tabla-tickets-dash {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla-tickets-dash th, 
+.tabla-tickets-dash td {
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #eeeeee;
+    vertical-align: middle;
+}
+
+.tabla-tickets-dash th {
+    background-color: #e8ecea; /* Fondo grisáceo claro para los encabezados */
+    color: #333333;
+    font-weight: bold;
+}
+
+.tabla-tickets-dash td small {
+    color: #777777;
+}
+
+/* ETIQUETAS DE ESTADO (Tags) */
+.tag-status {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.tag-status.naranja {
+    background-color: #ffebd8;
+    color: #e65100;
+}
+
+.tag-status.verde {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+/* BOTONES DE ACCIÓN (Editar y Eliminar) */
+.acciones-tabla {
+    display: flex;
+    gap: 6px;
+}
+
+.btn-accion {
+    border: none;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    color: white;
+}
+
+.btn-accion.editar {
+    background-color: #e64a19; /* Naranja para editar */
+}
+
+.btn-accion.eliminar {
+    background-color: #888888; /* Gris para eliminar */
+}
+
+.btn-accion:hover {
+    opacity: 0.9;
+}
+
+
+/* ========================================== */
+/* ESTILOS PANTALLA NOTIFICACIONES (.html)    */
+/* ========================================== */
+
+.contenedor-lista-notificaciones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Tarjeta base de la notificación */
+.tarjeta-notificacion {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-left: 5px solid #cccccc;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+/* Si el ingeniero ya realizó el ajuste, borde verde */
+.tarjeta-notificacion.resuelto {
+    border-left-color: #2e7d32;
+}
+
+/* Si está en revisión, borde azul/amarillo */
+.tarjeta-notificacion.revision {
+    border-left-color: #1976d2;
+}
+
+.icono-notificacion {
+    font-size: 1.5rem;
+    background-color: #f0f4f1;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-notificacion {
+    flex: 1;
+    text-align: left;
+}
+
+.info-notificacion h3 {
+    font-size: 1.05rem;
+    color: #111111;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.info-notificacion p {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.fecha-notificacion {
+    font-size: 0.8rem;
+    color: #888888;
+}
+
+/* Badges visuales de estado */
+.badge-notif {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.badge-notif.exitoso {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.badge-notif.espera {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+/* ================================================= */
+/* ESTILOS LOGIN, REGISTRO Y RECUPERAR CONTRASEÑA    */
+/* ================================================= */
+.contenedor-principal {
+    min-height: 100vh;
+    background-color: #2f5d5a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo-superior {
+    width: 100%;
+    background-color: #063c37;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.tarjeta-blanca {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.tarjeta-blanca h2 {
+    margin-bottom: 20px;
+    color: #111111;
+    font-size: 1.6rem;
+}
+
+.texto-ayuda {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.contenedor-avatar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.avatar-silueta {
+    width: 80px;
+    height: 80px;
+    background-color: #e0e6e5;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.campo-formulario {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.campo-formulario label {
+    display: block;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #222222;
+}
+
+.campo-formulario input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.caja-password-icono {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.icono-ojo {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+}
+
+.olvido-clave {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.olvido-clave a, .enlace-volver a {
+    color: #0d6159;
+    font-size: 0.85rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.enlace-volver {
+    margin-top: 15px;
+}
+
+.boton-naranja, .boton-generar-dash {
+    width: 100%;
+    background-color: #d84315;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.boton-generar-dash {
+    width: auto;
+    padding: 9px 18px;
+}
+
+.boton-naranja:hover, .boton-generar-dash:hover {
+    background-color: #bf360c;
+}
+
+.tag-status.azul {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.tag-status.rojo {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+/* Mensaje cuando una tabla o lista no tiene datos (o hubo un error) */
+.mensaje-vacio {
+    text-align: center;
+    color: #777777;
+    padding: 30px;
+    font-style: italic;
+}
